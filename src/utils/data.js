@@ -283,11 +283,11 @@ export const JOURNEY_STEPS = [
     color: "bg-purple-500",
   },
   {
-    year: "2026 - 2027",
-    title: "Administrateur Système DevOps – RNCP Niveau 6",
-    Company: "Ironhack – Formation en alternance",
-    description:
-      "Specializing in DevOps and Cloud Computing, building on my full-stack and backend experience with hands-on work in Docker, CI/CD, Terraform, Linux and AWS.",
+    year: "2027 - 2029(Planned)",
+    title: "Master's Degree in Cloud Engineering & DevOps – Admitted",
+    Company: "Sup de Vinci",
+    description: 
+     "Admitted to the Master's programme in Cloud Engineering & DevOps at Sup de Vinci, starting in September 2027. A two-year, Level 7 (RNCP 40165) programme focused on Cloud Computing, systems administration, automation, Infrastructure as Code, and DevOps practices.",
     icon: Cloud,
     color: "bg-orange-500",
   },
